@@ -417,6 +417,16 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
 .schedule-item time { color: #e8a687; font-family: var(--font-sans); font-weight: 200; }
 .schedule-item span, .schedule-item p { color: rgba(255,255,255,.68); }
 .schedule-item h3 { font-weight: 300; }
+.schedule-time { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.schedule-time small { color: rgba(255,255,255,.6); font-size: .72rem; letter-spacing: .04em; }
+.schedule-details { grid-column: 2 / -1; margin-top: -10px; }
+.schedule-details summary { display: inline-flex; align-items: center; gap: 7px; color: rgba(255,255,255,.72); font-size: .78rem; cursor: pointer; list-style: none; text-decoration: underline; text-decoration-color: rgba(255,255,255,.3); text-underline-offset: 4px; }
+.schedule-details summary::-webkit-details-marker { display: none; }
+.schedule-details summary::after { content: "+"; color: #e8a687; font-size: 1rem; line-height: 1; text-decoration: none; }
+.schedule-details[open] summary::after { content: "−"; }
+.schedule-details__content { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 36px; max-width: 820px; padding-top: 16px; }
+.schedule-details__content p { display: grid; gap: 4px; font-size: .88rem; line-height: 1.55; }
+.schedule-details__content strong { color: var(--white); font-size: .67rem; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
 
 .person-card, .testimonial, .values-grid article, .contact-form-wrap, .visit-card, .location-card { border-radius: 0; box-shadow: none; }
 .person-card img, .trainer-card__image img { filter: grayscale(.38) saturate(.55); }
@@ -506,6 +516,8 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
   .contact-strip__grid { grid-template-columns: 1fr; }
   .contact-strip__grid > div { min-height: 128px; padding: 24px 8px; border-right: 0; border-bottom: 1px solid #d8dfe2; }
   .contact-strip__grid > div:last-child { border-bottom: 0; }
+  .schedule-details { grid-column: 2; margin-top: 0; }
+  .schedule-details__content { grid-template-columns: 1fr; gap: 12px; padding-top: 13px; }
 }
 
 @view-transition { navigation: auto; }
