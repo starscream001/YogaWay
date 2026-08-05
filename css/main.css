@@ -355,7 +355,7 @@ em { color: var(--accent); font-family: var(--font-serif); font-weight: 400; }
 }
 
 /* Clean editorial direction: light, photographic and close to the original YogaWay mood. */
-body { font-weight: 300; }
+body { overflow-x: hidden; font-weight: 300; }
 h1, h2, h3 { font-weight: 300; letter-spacing: .005em; }
 em { color: var(--accent); font-family: inherit; font-style: normal; font-weight: 300; }
 .section { padding-block: 120px; }
@@ -431,16 +431,17 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
 .trainer-card__number { color: rgba(19,168,223,.1); font-family: var(--font-sans); font-weight: 200; }
 .tag-list li { border-radius: 0; }
 
-.visual-masthead { position: relative; min-height: 520px; overflow: hidden; background-color: #dce4e8; background-image: linear-gradient(90deg, rgba(226,233,236,.93), rgba(239,243,245,.54)), url("../img/cta-bg.jpg"); background-size: cover; background-position: center; }
-.visual-masthead::after { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: rgba(67,82,89,.12); }
-.visual-masthead__figure { position: absolute; right: -2%; bottom: -12%; width: min(58vw, 760px); height: 112%; object-fit: contain; object-position: right bottom; filter: grayscale(.45) saturate(.45) contrast(.94); }
-.visual-masthead__content { position: relative; z-index: 1; display: flex; min-height: 520px; flex-direction: column; align-items: flex-start; justify-content: center; }
+.visual-masthead { position: relative; z-index: 2; min-height: 520px; overflow: visible; background-color: #dce4e8; background-image: linear-gradient(90deg, rgba(226,233,236,.93), rgba(239,243,245,.54)), url("../img/cta-bg.jpg"); background-size: cover; background-position: center; }
+.visual-masthead::after { content: ""; position: absolute; z-index: 1; inset: auto 0 0; height: 1px; background: rgba(67,82,89,.12); }
+.visual-masthead__figure { position: absolute; z-index: 2; right: 2%; bottom: -44px; width: min(82vw, 1120px); height: calc(100% + 44px); object-fit: contain; object-position: right bottom; filter: grayscale(.45) saturate(.45) contrast(.94); pointer-events: none; }
+.visual-masthead__content { position: relative; z-index: 3; display: flex; min-height: 520px; flex-direction: column; align-items: flex-start; justify-content: center; }
 .visual-masthead__content h1 { max-width: 760px; margin-bottom: 18px; font-size: clamp(3.5rem, 6.1vw, 6.2rem); font-weight: 200; line-height: 1.04; }
 .visual-masthead__content > p:last-child { max-width: 520px; color: #637078; font-size: 1.08rem; letter-spacing: .02em; }
-.visual-masthead--trainers .visual-masthead__figure { right: 3%; transform: scaleX(-1); }
-.visual-masthead--contact .visual-masthead__figure { right: -6%; opacity: .88; }
+.visual-masthead--trainers .visual-masthead__figure { right: 1%; transform: scaleX(-1); }
+.visual-masthead--contact .visual-masthead__figure { right: 2%; opacity: .92; }
+.visual-masthead + section { position: relative; z-index: 1; }
 
-.contact-strip { border-bottom: 1px solid #d8dfe2; background: #fff; }
+.contact-strip { padding-top: 34px; border-bottom: 1px solid #d8dfe2; background: #fff; }
 .contact-strip__grid { display: grid; grid-template-columns: 1fr 1fr; }
 .contact-strip__grid > div { display: grid; min-height: 150px; align-content: center; gap: 5px; padding: 28px 55px; border-right: 1px solid #d8dfe2; }
 .contact-strip__grid > div:last-child { border-right: 0; }
@@ -464,7 +465,7 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
   .hero__content { padding: 70px 0 0; }
   .hero__visual { min-height: 500px; }
   .hero__image-wrap { inset: 0 -80px; }
-  .visual-masthead__figure { right: -20%; width: 78vw; opacity: .68; }
+  .visual-masthead__figure { right: -10%; bottom: -34px; width: 98vw; height: calc(100% + 34px); opacity: .68; }
   .visual-masthead__content h1 { max-width: 650px; }
   .contact-strip__grid > div { padding-inline: 30px; }
 }
@@ -478,7 +479,7 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
   .visual-masthead, .visual-masthead__content { min-height: 520px; }
   .visual-masthead__content { justify-content: flex-start; padding-top: 62px; }
   .visual-masthead__content h1 { max-width: 92%; font-size: clamp(2.8rem, 13.5vw, 4rem); }
-  .visual-masthead__figure { right: -36%; bottom: -14%; width: 126vw; height: 82%; opacity: .62; }
+  .visual-masthead__figure { right: -30%; bottom: -24px; width: 132vw; height: 84%; opacity: .62; }
   .visual-masthead--trainers .visual-masthead__figure { right: -30%; }
   .contact-strip__grid { grid-template-columns: 1fr; }
   .contact-strip__grid > div { min-height: 128px; padding: 24px 8px; border-right: 0; border-bottom: 1px solid #d8dfe2; }
