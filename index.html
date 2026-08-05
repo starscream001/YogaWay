@@ -1,431 +1,206 @@
-<!DOCTYPE html>
-<html lang="zxx" class="no-js">
-
+<!doctype html>
+<html lang="ru">
 <head>
-	<!-- Mobile Specific Meta -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<!-- Favicon-->
-	<link rel="shortcut icon" href="img/fav.png">
-	<!-- Author Meta -->
-	<meta name="author" content="colorlib">
-	<!-- Meta Description -->
-	<meta name="description" content="">
-	<!-- Meta Keyword -->
-	<meta name="keywords" content="">
-	<!-- meta character set -->
-	<meta charset="UTF-8">
-	<!-- Site Title -->
-	<title>YogaWay</title>
-
-	<link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,400,500,700" rel="stylesheet">
-	<!--
-			CSS
-			============================================= -->
-	<link rel="stylesheet" href="css/linearicons.css">
-	<link rel="stylesheet" href="css/font-awesome.min.css">
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-	<link rel="stylesheet" href="css/nice-select.css">
-	<link rel="stylesheet" href="css/animate.min.css">
-	<link rel="stylesheet" href="css/owl.carousel.css">
-	<link rel="stylesheet" href="css/jquery-ui.css">
-	<link rel="stylesheet" href="css/main.css">
-	<link rel="stylesheet" href="css/icons.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Йога, пилатес и практики осознанного движения во Всеволожске. Небольшие группы, внимательные преподаватели и занятия для любого уровня.">
+  <meta name="theme-color" content="#173f38">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="YogaWay — пространство движения и спокойствия">
+  <meta property="og:description" content="Йога во Всеволожске для начинающих и продолжающих. Первое занятие — знакомство с практикой и преподавателем.">
+  <meta property="og:image" content="./img/og-yogaway.png">
+  <title>YogaWay — йога во Всеволожске</title>
+  <link rel="icon" href="./img/fav.png">
+  <link rel="stylesheet" href="./css/main.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "YogaWay",
+      "telephone": "+79818316521",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Всеволожск",
+        "streetAddress": "мкр. Южный, ул. Центральная, 2",
+        "addressCountry": "RU"
+      }
+    }
+  </script>
 </head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="header-note">
+      <div class="container header-note__inner">
+        <span>Первое знакомство с практикой — в комфортном темпе</span>
+        <a data-phone-link href="tel:+79818316521"><span data-site-phone>+7 981 831-65-21</span></a>
+      </div>
+    </div>
+    <div class="container header-main">
+      <a class="brand" href="./index.html" aria-label="YogaWay — на главную">
+        <span class="brand__mark" aria-hidden="true">Y</span>
+        <span><strong data-site-name>YogaWay</strong><small>студия движения</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-button>
+        <span class="sr-only">Открыть меню</span><span></span><span></span><span></span>
+      </button>
+      <nav class="site-menu" id="site-menu" aria-label="Основная навигация" data-menu>
+        <a href="./index.html" data-nav="home">Главная</a>
+        <a href="./about.html" data-nav="about">О студии</a>
+        <a href="./trainers.html" data-nav="trainers">Преподаватели</a>
+        <a href="./contact.html" data-nav="contact">Контакты</a>
+        <a class="button button--small" href="#trial">Пробное занятие</a>
+      </nav>
+    </div>
+  </header>
 
-<body>
-	<!-- start header Area -->
-	<header id="header">
-		<div class="header-top">
-			<div class="container">
-				<div class="row">
-					 <div class="col-lg-6 col-sm-6 col-8 header-top-left no-padding">
-					    <!-- https://codepen.io/chandrashekhar/pen/NXgxmY -->
-						<ul class="socialIcons">
-						  <li><a href="https://vk.com/yogaway_iuzhnyi" target="blank" class="vk"><i class="fa fa-vk"></i></a></li>
-						  <li><a href="https://wa.me/79818316521" target="blank" class="whatsapp"><i class="fa fa-whatsapp"></i></a></li>
-						  <li><a href="https://www.instagram.com/vsev_yogaway/" target="blank" class="instagram"><i class="fa fa-instagram"></i></a></li>
-						  <li><a href="https://t.me/rozman_YogaWay" target="blank" class="telegram"><i class="fa fa-telegram"></i></a></li>
-						</ul>						
-						
-						
-					</div>
-					<div class="col-lg-6 col-sm-6 col-4 header-top-right no-padding">
-						<a href="tel:+79818316521">
-							<span class="text">+7 981 831 65 21</span>
-						</a>
-						<a class="book-now" href="https://starscream001.github.io/timetableYogaWay/">Расписание занятий</a>
-					</div>
-					
-					<div class="container position-nav-container">
-						<div class="row align-items-center justify-content-between d-flex">
-							<div id="logo">
-								<a href="index.html"><img src="img/logo.png" alt="" title="" /></a>
-							</div>
-							<nav id="nav-menu-container">
-								<ul class="nav-menu">
-									<li><a class="active" href="index.html">Главная</a></li>
-									<li><a href="about.html">О нас</a></li>
-									<li><a href="trainers.html">Инструктора</a></li>
-									<li><a href="contact.html">Контакты</a></li>
-								</ul>
-							</nav><!-- #nav-menu-container -->
-						</div>
-					</div>
-					
-					
-				</div>
-			</div>
-		</div>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow">Йога во <span data-site-city>Всеволожске</span></p>
+          <h1>Больше опоры.<br><em>Меньше спешки.</em></h1>
+          <p class="hero__lead">Помогаем почувствовать тело сильнее и свободнее через йогу, пилатес и мягкие практики движения.</p>
+          <div class="button-row">
+            <a class="button" href="#trial">Записаться на пробное</a>
+            <a class="button button--ghost" href="#schedule">Посмотреть расписание</a>
+          </div>
+          <ul class="hero__benefits" aria-label="Преимущества студии">
+            <li>Группы до 10 человек</li>
+            <li>Подходит новичкам</li>
+            <li>Инвентарь в студии</li>
+          </ul>
+        </div>
+        <div class="hero__visual" data-reveal>
+          <div class="hero__image-wrap">
+            <img src="./img/banner-img.png" alt="Девушка практикует йогу в светлом зале" width="720" height="720">
+          </div>
+          <div class="hero__card">
+            <strong>4,9</strong>
+            <span>средняя оценка<br>учеников студии</span>
+          </div>
+        </div>
+      </div>
+      <div class="container stats" aria-label="Студия в цифрах">
+        <div><strong>8+</strong><span>лет практики</span></div>
+        <div><strong>6</strong><span>направлений</span></div>
+        <div><strong>5</strong><span>преподавателей</span></div>
+        <div><strong>30+</strong><span>занятий в неделю</span></div>
+      </div>
+    </section>
 
-	</header>
-	<!-- end header Area -->
+    <section class="section section--cream" id="directions">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div><p class="eyebrow">Выберите свою практику</p><h2>Направления для разного состояния</h2></div>
+          <p>Не обязательно быть гибким или подготовленным. Преподаватель предложит подходящий вариант и поможет двигаться без сравнения с другими.</p>
+        </div>
+        <div class="class-grid">
+          <article class="class-card class-card--wide" data-reveal>
+            <img src="./img/featured-class/f2.jpg" alt="Групповое занятие классической йогой" loading="lazy">
+            <div class="class-card__content"><span>Любой уровень · 75 минут</span><h3>Хатха-йога</h3><p>Сбалансированная практика для силы, мобильности и спокойного внимания.</p><a href="#trial">Выбрать занятие <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="class-card" data-reveal>
+            <img src="./img/featured-class/f1.jpg" alt="Занятие йогой в гамаках" loading="lazy">
+            <div class="class-card__content"><span>Начальный уровень · 60 минут</span><h3>Йога в гамаках</h3><p>Мягкое вытяжение, лёгкость и новый опыт движения.</p><a href="#trial">Выбрать занятие <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="class-card" data-reveal>
+            <img src="./img/featured-class/f3.jpg" alt="Спокойная практика пилатеса" loading="lazy">
+            <div class="class-card__content"><span>Любой уровень · 60 минут</span><h3>Пилатес</h3><p>Точная работа с корпусом, осанкой и устойчивостью.</p><a href="#trial">Выбрать занятие <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="class-card" data-reveal>
+            <img src="./img/featured-class/f6.jpg" alt="Мягкая практика йоги для будущих мам" loading="lazy">
+            <div class="class-card__content"><span>С 14-й недели · 60 минут</span><h3>Йога для беременных</h3><p>Бережное движение, дыхание и подготовка к родам.</p><a href="#trial">Выбрать занятие <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="class-card class-card--accent" data-reveal>
+            <div class="class-card__content"><span>Не знаете, что выбрать?</span><h3>Подберём практику вместе</h3><p>Расскажите о своём опыте и самочувствии — администратор посоветует подходящую группу.</p><a href="./contact.html">Получить рекомендацию <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	<!-- start banner Area -->
-	<section class="banner-area relative" id="home">
-		<div class="overlay overlay-bg"></div>
-		<div class="container-fluid">
-			<div class="row fullscreen d-flex align-items-center justify-content-between">
-				<div class="col-lg-6 col-md-6 banner-img">
-					<img class="img-fluid" src="img/banner-img.png" alt="">
-				</div>
-				<div class="banner-content col-lg-6 col-md-6">
-					<h1 class="text-uppercase">
-						<span>YogaWay</span>  <br> Начните меняться уже сегодня!
-					</h1>
-					<a href="https://starscream001.github.io/timetableYogaWay/" class="primary-btn mt-40">Расписание занятий</a>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End banner Area -->
+    <section class="section story">
+      <div class="container story__grid">
+        <div class="story__visual" data-reveal>
+          <img src="./img/about-img.png" alt="Пространство для спокойной практики йоги" loading="lazy">
+          <div class="story__quote">«Практика начинается не с идеальной формы, а с внимания к себе»</div>
+        </div>
+        <div class="story__content" data-reveal>
+          <p class="eyebrow">Пространство YogaWay</p>
+          <h2>Здесь можно быть собой</h2>
+          <p class="lead-text">Мы создали студию, в которой движение становится способом восстановить силы, а не ещё одной задачей на результат.</p>
+          <ul class="check-list">
+            <li><strong>Внимание преподавателя</strong><span>Небольшие группы и варианты упражнений под ваш уровень.</span></li>
+            <li><strong>Бережная атмосфера</strong><span>Без соревнования, оценок и требований к «идеальной» гибкости.</span></li>
+            <li><strong>Понятный путь</strong><span>Помогаем выбрать направление и выстроить регулярную практику.</span></li>
+          </ul>
+          <a class="text-link" href="./about.html">Узнать больше о студии <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
 
-	<!-- Start About Us Area -->
-	<section class="about-area section-gap">
-		<div class="container">
-			<div class="row d-flex justify-content-center">
-				<div class="col-lg-12">
-					<div class="section-title-wrap text-center">
-						<h1>Приветствуем вас!</h1>
-						<h1>И добро пожаловать в Семейный Йога-Центр "YogaWay"!</h1>
-					</div>
-				</div>
-			</div>
+    <section class="section section--green" id="schedule">
+      <div class="container">
+        <div class="section-heading section-heading--light" data-reveal>
+          <div><p class="eyebrow">Ближайшие занятия</p><h2>Найдите время для себя</h2></div>
+          <p>Это демонстрационное расписание шаблона. Полную актуальную версию можно открыть отдельной кнопкой.</p>
+        </div>
+        <div class="schedule-filters" aria-label="Фильтр расписания">
+          <button type="button" class="is-active" data-schedule-filter="all" aria-pressed="true">Все дни</button>
+          <button type="button" data-schedule-filter="mon" aria-pressed="false">Понедельник</button>
+          <button type="button" data-schedule-filter="wed" aria-pressed="false">Среда</button>
+          <button type="button" data-schedule-filter="sat" aria-pressed="false">Суббота</button>
+        </div>
+        <div class="schedule-list">
+          <article class="schedule-item" data-schedule-day="mon"><time>09:30</time><div><span>Понедельник</span><h3>Мягкая хатха-йога</h3></div><p>Розалия · 75 мин</p><a href="#trial" aria-label="Записаться на мягкую хатха-йогу">Записаться</a></article>
+          <article class="schedule-item" data-schedule-day="mon"><time>19:00</time><div><span>Понедельник</span><h3>Йога в гамаках</h3></div><p>Ирина · 60 мин</p><a href="#trial" aria-label="Записаться на йогу в гамаках">Записаться</a></article>
+          <article class="schedule-item" data-schedule-day="wed"><time>18:30</time><div><span>Среда</span><h3>Пилатес</h3></div><p>Ольга · 60 мин</p><a href="#trial" aria-label="Записаться на пилатес">Записаться</a></article>
+          <article class="schedule-item" data-schedule-day="sat"><time>11:00</time><div><span>Суббота</span><h3>Йога для начинающих</h3></div><p>Розалия · 75 мин</p><a href="#trial" aria-label="Записаться на йогу для начинающих">Записаться</a></article>
+        </div>
+        <div class="schedule-action"><a class="button button--light" data-schedule-link href="https://starscream001.github.io/timetableYogaWay/" target="_blank" rel="noopener noreferrer">Открыть полное расписание</a></div>
+      </div>
+    </section>
 
-			<div class="row justify-content-between align-items-center">
-				<div class="col-lg-6 about-right">
-					<div class="row">
-						<div class="col-lg-6">
-							<div class="single-about">
-								<h4>Почему мы</h4>
-								<p>
-									Это пространство мы бережно создаём для вас, для того, чтобы укреплять основу нашей человечности - семью!
-								</p>
-							</div>
-						</div>
-						<div class="col-lg-6">
-							<div class="single-about">
-								<h4>Наше пространство</h4>
-								<p>
-									Мы надеемся, что наш центр - это такое место, где хорошо, уютно, интересно, полезно, и ребёнку, и родителям!
-								</p>
-							</div>
-						</div>
-						<div class="col-lg-6">
-							<div class="single-about">
-								<h4>Направления</h4>
-								<p>
-									В нашем Центре работают различные направления занятий: для взрослых, для детей, для семьи!
-								</p>
-							</div>
-						</div>
-						<div class="col-lg-6">
-							<div class="single-about">
-								<h4>Наши преподаватели</h4>
-								<p>
-									Первокласные квалифицированные и сертифицированные специалисты с большим опытом.
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div><p class="eyebrow">Команда</p><h2>Преподаватели, которым можно доверять</h2></div>
+          <p>Опытные специалисты объясняют понятно, внимательно следят за техникой и помогают адаптировать практику.</p>
+        </div>
+        <div class="trainer-preview">
+          <article class="person-card" data-reveal><img src="./img/t1.jpg" alt="Преподаватель йоги Розалия Алёхина" loading="lazy"><div><span>Хатха-йога · йога в гамаках</span><h3>Розалия Алёхина</h3><p>Помогает сделать практику регулярной и внимательной к телу.</p></div></article>
+          <article class="person-card" data-reveal><img src="./img/t2.jpg" alt="Преподаватель пилатеса Ирина" loading="lazy"><div><span>Пилатес · здоровая спина</span><h3>Ирина</h3><p>Сочетает точную технику, спокойный темп и заботу о каждом участнике.</p></div></article>
+          <article class="person-card" data-reveal><img src="./img/t3.jpg" alt="Преподаватель йоги Ольга Ульянова" loading="lazy"><div><span>Йога для начинающих</span><h3>Ольга Ульянова</h3><p>Раскрывает практику через движение, дыхание и понятные объяснения.</p></div></article>
+        </div>
+        <div class="center-action"><a class="button button--outline" href="./trainers.html">Познакомиться со всей командой</a></div>
+      </div>
+    </section>
 
-				<div class="col-lg-6 about-left">
-					<img class="img-fluid" src="img/about-img.png" alt="">
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End About Us Area -->
+    <section class="section section--sand">
+      <div class="container testimonial-grid">
+        <div data-reveal><p class="eyebrow">Отзывы учеников</p><h2>Изменения, которые чувствуют</h2><p class="lead-text">Самое важное для нас — чтобы практика поддерживала людей за пределами коврика.</p></div>
+        <figure class="testimonial" data-reveal><blockquote>«После нескольких месяцев плечи расправились, появилось больше энергии. На занятиях всё объясняют спокойно и тактично, время пролетает незаметно».</blockquote><figcaption><strong>Елена</strong><span>занимается йогой и пилатесом</span></figcaption></figure>
+        <figure class="testimonial" data-reveal><blockquote>«Здесь я впервые перестала сравнивать себя с другими. Можно двигаться в своём темпе и всегда получить понятную подсказку преподавателя».</blockquote><figcaption><strong>Варвара</strong><span>группа для начинающих</span></figcaption></figure>
+      </div>
+    </section>
 
-	<!-- Start Features Area -->
-	<section class="feature-area section-gap">
-		<div class="container">
-			<div class="row d-flex justify-content-center">
-				<div class="col-lg-12">
-					<div class="section-title-wrap text-center">
-						<h1>Направления нашего центра</h1>
-						<h4>Начни меняться уже сегодня</h4>
-					</div>
-				</div>
-			</div>
-			<div class="row justify-content-center d-flex align-items-center">
-				<div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f1.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Йога в гамаках</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-						<p>
-							<a href="https://vk.com/topic-139946901_46790093">Узнать подробнее</a>
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f2.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Йога</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-						<p>
-							<a href="https://vk.com/topic-139946901_46790164">Узнать подробнее</a>
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f3.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Пилатес</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-						<p>
-							<a href="https://vk.com/topic-139946901_46790253">Узнать подробнее</a>
-						</p>
-					</div>
-				</div><div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f4.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Единоборство для взрослых Вин Чун</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-						<p>
-							<a href="https://vk.com/vsevwingchun">Узнать подробнее</a>
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f5.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Растяжка и силовые тренировки</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-6 col-md-6 single-feature">
-					<figure>
-						<img class="img-fluid" src="img/featured-class/f6.jpg" alt="">
-						<div class="overlay overlay-bg"></div>
-					</figure>
-					<div class="text-center">
-						<h4 class="mb-10">Йога для беременных</h4>
-						<p>
-							<a href="https://starscream001.github.io/timetableYogaWay/">Записаться на занятие</a>
-						</p>
-						<p>
-							<a href="https://vk.com/topic-139946901_46790373">Узнать подробнее</a>
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End Features Area -->
+    <section class="section" id="trial">
+      <div class="container trial-card" data-reveal>
+        <div><p class="eyebrow">Первый шаг</p><h2>Попробуйте занятие без обязательств</h2><p>Ответим на вопросы, подберём направление и расскажем, что взять с собой.</p></div>
+        <div class="trial-card__actions"><a class="button button--light" data-whatsapp-link href="https://wa.me/79818316521" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a><a class="button button--ghost-light" data-phone-link href="tel:+79818316521">Позвонить</a></div>
+      </div>
+    </section>
+  </main>
 
-	<!-- Start testomial Area -->
-	<section class="testomial-area section-gap">
-		<div class="container">
-			<div class="row d-flex justify-content-center">
-				<div class="col-lg-12">
-					<div class="section-title-wrap text-center">
-						<h1>Отзывы наших клиентов</h1>
-						<p>Еще больше отзывов Вы можете посмотреть в группе в контакте</p>
-					</div>
-				</div>
-			</div>
-
-			<div class="row">
-				<div class="active-testimonial-carusel">
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t1.png" alt="">
-						<p class="desc">
-							Искала рядом с домом центр для занятий "Йога" и нашла центр YOGAWAY. Спасибо огромное, за проведение занятий Розалии - "Йоге в гамаках" и Ирине - "Пилатес". Розалия и Ирина находят к каждому индивидуальный подход, объясняют доступно и тактично, а главное на позитиве. Время пролетает не заметно. Занятия проходят в удобное время, особенно для тех кто работает в СПБ и добирается домой через пробки. После 5 месяцев занятий тело немного подтянулось, плечи расправились. Розалия, Ирина спасибо огромное за ваше терпение и труд!
-						</p>
-						<h4>Елена Копертехина</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t2.png" alt="">
-						<p class="desc">
-							Вот уже год занимаюсь Вин-Чун у Ильи. За это время не было ни одной скучной тренировки. Теория давалась доступным языком и подкреплялась практикой в соло и парных упражнениях. По началу было очень тяжело, так как спортом толком не занимался с универа, но как только организм пришел в форму, тренировки стали еще интереснее. На занятиях сформировался дружный коллектив, где каждый готов помочь отработать нужный навык и поделиться личным опытом его применения. Это далает тренировки эффективнее и безопаснее. Илья внимательно следит, чтобы мы правильно применяли полученные техники и избегали ошибок при их отработке. В итоге потраченные усилия позволили двоим из нас взять золото и серебро на городских соревнованиях по единоборствам. Так что, если есть желание держать себя в форме, дерзайте! https://vk.com/wall-137550733_1248
-						</p>
-						<h4>Александр Ортянов</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t3.png" alt="">
-						<p class="desc">
-							Хочу поблагодарить семейный центр Yogaway, в особенности Розалию Алехину за профессионализм и индивидуальный подход в работе.
-						</p>
-						<h4>Ксюня Коршунова</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t4.png" alt="">
-						<p class="desc">
-							Я знаю Розалию как чуткого, отзывчивого и квалифицированного специалиста. Желаю приятных клиентов)
-						</p>
-						<h4>Лев Прошкин</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t5.png" alt="">
-						<p class="desc">
-							Здравствуйте всем! Хочу выразить огромную благодарность и восторг Учителю йоги для начинающих Ульяновой Ольге Михайловне! Занимаюсь у неё уже 2 года! Каждое занятие очень насыщенное, в отличие от многих, учитель объясняет все : от техники безопасности до каждой каждой мелочи. Всегда очень внимательна, занятия очень интересные. Ольга учит не только самим асанам, но и духовным практикам, практикам дыхания и мудрости жизни. Полна идей и душевности.
-Спасибо огромное за ваш труд и неравнодушие! Благодаря вам я смогла хоть немного прикоснуться к знаниям и практикам настоящей йоги! Ни на что не променяю эти занятия!
-						</p>
-						<h4>Варвара Гудкова</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t6.png" alt="">
-						<p class="desc">
-							Огромное спасибо Администратору Вашего центра за организацию лекции практикующего педиатра Анны Пузановой "Прививки: за и против". Хочется, чтобы как можно больше будущих и настоящих мам получили наиценнейшую информацию об иммунитете ребенка, о вакцинации, ответы на интересующие вопросы из уст такого профессионального, грамотного и думающего врача!!! С удовольствием буду ждать лекции Анны Пузановой по другим темам в Вашем центре и рекомендовать всем своим знакомым!!! Ещё раз спасибо!!! Всем здоровья!!! ❤️
-						</p>
-						<h4>Ольга Сорокина</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t7.png" alt="">
-						<p class="desc">
-							Спасибо!🙏
-						</p>
-						<h4>Арх Стрекалова</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t8.png" alt="">
-						<p class="desc">
-							Спасибо большое за организацию лекции врача педиатора Анны Пузановой о прививках за и против!!Хотелось бы посетить все лекции этого врача в Вашем центре!!!!!!!Ждем с нетерпением!!!!!
-						</p>
-						<h4>Ева Штерн</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-					<div class="single-testimonial item">
-						<img class="mx-auto rounded-circle" src="img/t9.png" alt="">
-						<p class="desc">
-							Изначально от семинара были иные ожидания - думал больше уделим внимания асанам. Но в результате все пришло в норму и вторая "теоретическая" часть внесла гармонию. В моей жизни Йога все больше и больше из обычного "фитнеса" перерастает в нечто большее, окружающее со всех сторон. Уверен многие меня понимают😊 Розалия спасибо за семинар🙏
-						</p>
-						<h4>Геннадий Мельников</h4>
-						<p>
-							Отзыв из ВК
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End testomial Area -->
-
-	<!-- start footer Area -->
-	<footer class="footer-area section-gap">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-3  col-md-6 col-sm-6">
-					<div class="single-footer-widget">
-						<h4>О нас</h4>
-						<p>
-							Всю необходимую информацию Вы можете узнать по телефону или в расписании, которые находятся в шапке страницы
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4  col-md-6 col-sm-6">
-					<div class="single-footer-widget">
-						<h4>Контакты</h4>
-						<p>
-							г. Всеволожск мкрн. Южный Центральная 2, парадная 2, вход со двора
-						</p>
-						<p class="number">
-							+7-981-831-65-21 <br>
-						</p>
-					</div>
-				</div>
-			</div>
-			<div class="footer-bottom row align-items-center">
-				<div class="col-lg-6 col-sm-12 footer-social">				
-				  <a href="https://vk.com/yogaway_iuzhnyi" target="blank" class="vk"><i class="fa fa-vk"></i></a>
-				  <a href="https://wa.me/79818316521" target="blank" class="whatsapp"><i class="fa fa-whatsapp"></i></a>
-				  <a href="https://www.instagram.com/vsev_yogaway/" target="blank" class="instagram"><i class="fa fa-instagram"></i></a>
-				  <a href="https://t.me/rozman_YogaWay" target="blank" class="telegram"><i class="fa fa-telegram"></i></a>
-				</div>
-			</div>
-		</div>
-		
-		
-	</footer>
-	<!-- End footer Area -->
-
-
-	<script src="js/vendor/jquery-2.2.4.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-	 crossorigin="anonymous"></script>
-	<script src="js/vendor/bootstrap.min.js"></script>
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBhOdIF3Y9382fqJYt5I_sswSrEw5eihAA"></script>
-	<script src="js/easing.min.js"></script>
-	<script src="js/hoverIntent.js"></script>
-	<script src="js/superfish.min.js"></script>
-	<script src="js/jquery.ajaxchimp.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/jquery.tabs.min.js"></script>
-	<script src="js/jquery.nice-select.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/mail-script.js"></script>
-	<script src="js/main.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand brand--footer" href="./index.html"><span class="brand__mark" aria-hidden="true">Y</span><span><strong data-site-name>YogaWay</strong><small>студия движения</small></span></a><p>Пространство бережной практики для тела и внимания.</p></div>
+      <div><h2>Навигация</h2><a href="./about.html">О студии</a><a href="./trainers.html">Преподаватели</a><a href="#schedule">Расписание</a><a href="./contact.html">Контакты</a></div>
+      <div><h2>Контакты</h2><a data-phone-link href="tel:+79818316521"><span data-site-phone>+7 981 831-65-21</span></a><p data-site-address>Всеволожск, мкр. Южный, ул. Центральная, 2</p><a data-map-link href="https://yandex.ru/maps/" target="_blank" rel="noopener noreferrer">Открыть на карте</a></div>
+      <div><h2>Мы на связи</h2><a data-vk-link href="https://vk.com/yogaway_iuzhnyi" target="_blank" rel="noopener noreferrer">ВКонтакте</a><a data-telegram-link href="https://t.me/rozman_YogaWay" target="_blank" rel="noopener noreferrer">Telegram</a><a data-instagram-link href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-current-year></span> YogaWay</span><a href="./contact.html#privacy">Политика конфиденциальности</a></div>
+  </footer>
+  <script type="module" src="./js/main.js"></script>
 </body>
-
 </html>
